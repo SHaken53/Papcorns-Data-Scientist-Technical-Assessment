@@ -1,0 +1,15 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+build_nb.py
+getting_started.ipynb
+
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/.npm-cache/
+dashboard/*.log
+dashboard/*.tsbuildinfo
